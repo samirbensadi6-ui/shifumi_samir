@@ -1,63 +1,45 @@
-//deuxieme fonction ()
-//role:le choix de l'ordinateur 
-//parametre : 
-//return: choix de l'ordinateur entre 0,1 et 2
+//ecrire un script pour jouer a papier,cailloux ciseau avec l'utilisateur contre l'ordinateur
 
+//premiere fonction
+//role choix de l'utilisateur
+//parametre rien
+//return le choix fait par l'utilisateur
 
-//troisieme fonction (comparaison)
-//role comparez les choix de l'ultisateur et de l'ordianteur 
-//parametre les choix fait par l'ordinateur et l'utilisateur 
-//return: rien
-
-//quatrieme fonction 
-//role 
-
-//return: afficher le resultat
-
-//math.floor
-//math.random()*3
-
-
-function choixUtlisateur(){
-    let utilisateur = prompt("choisis entre cailloux,papier,ciseau").toLocaleLowerCase()
-    
-    return utilisateur;
-   
-
+function choixJoueur3 (){
+    let joueur3 = prompt("choisis entre papier,cailloux,ciseau");
+    return joueur3
 }
 
-//deuxieme fonction (nbrAleatoire)
-//role:choisir un nombre aleatoirement
-//parametre : 
-//return: nombre aleatoire choisis
 
+//deuxieme fonction
+//role nombre choisis aleatoirement par l'ordi entre (0,1 et 2)
+//parametre nbr pioche
+//return nombre pioché
 
-function nbrAleatoire(nbrPioche){
-    let nbrPioche = Math.floor(Math.random()*3);
+function nbrAleatoireOrdi3 (){
+    let Ordi3 = Math.floor(Math.random()*3).toLocaleLowerCase
+    return Ordi3
 }
 
-//troisieme fonction (comparaison)
-//role transformer le chiffre pioche en chaine de carctere 
-//parametre nbrpioche
-//return: la convertion choix de l'ordianteur
 
-function convertion1 (nbrPioche){
-    if(){
-        return
+//troisieme fonction
+//role comparez les choix fait par l'utilisateur et le nombre choisis aleatoirement entre (0,1 et 2)
+//parametre le choixutili et le nombrepioche
+//return le resultat de qui a gagné
+function CompareChoix (choixJoueur3, nbrAleatoireOrdi3){
+    if 
+}
+//quatrieme fonction
+//role afficher les choix fait par l'utili et l'ordi
+//parametre le xhoisutli et le nbr pioche
+//return rien car elle affiche
+
+function Winner (choixJoueur3, nbraleatoireOrdi3){
+    if(joueur3 === "ciseau" && Ordi3 === "papier"){
+        return "bravo joueur tu as gagné"
+    } else if(joueur === "cailloux" && Ordi3 === "ciseau") {
+        return "bravo joueur tu as gagné"
+    } else if(joueur3 === ""){
+
     }
-
-}
-
-// function jouer voir correction
-
-
-//Exo 9
-
-
-
-
-
-
-
-
-
+    
